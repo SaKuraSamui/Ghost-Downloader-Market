@@ -1,0 +1,9 @@
+repo = "SaKuraSamui/Ghost-Downloader-MultiWAN"
+branch = "main"
+readme = "README.md"
+assetPattern = "multi_wan_pack-*.zip"
+icon = "docs/images/icon.png"
+
+name = "Ghost Downloader Multi-WAN"
+summary = "多网卡与路由器多拨带宽叠加，智能调度跑满多条宽带"
+tags = ["网络", "多拨"]

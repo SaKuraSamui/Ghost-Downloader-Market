@@ -1,0 +1,10 @@
+repo = "SaKuraSamui/Smoothie-Ghost-Downloader"
+branch = "main"
+readme = "README.md"
+assetPattern = "vsync_scroll_pack-*.zip"
+icon = "docs/images/logo.png"
+
+name = "Smoothie Ghost Downloader"
+summary = "60-240 Hz 高刷自适应与渲染优化，让界面滚动与交互更丝滑"
+tags = ["界面", "渲染"]
+isFeatured = true
